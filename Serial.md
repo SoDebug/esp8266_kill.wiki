@@ -23,7 +23,7 @@
 ![PICTURE How-to-serial-4](https://raw.githubusercontent.com/wiki/spacehuhn/esp8266_deauther/img/howto_serial_4.jpg)  
 
 
-You can find a list with all serial commands [here](https://github.com/spacehuhn/esp8266_deauther/blob/master/serialcommands.md).  
+You can find a list with all serial commands [here](https://github.com/SoDebug/esp8266_kill/blob/master/serialcommands.md).  
 
 
 **Here is collection of small descriptions, tips and tutorials on how to use the serial command line interface.**  

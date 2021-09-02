@@ -4,8 +4,8 @@
 2) Connect to `pwned` with the password `deauther`.  
 3) Open 192.168.4.1 (or deauth.me)
 
-If you don't see a `pwned` network, flash the ESP8266 again. See [installation](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation) for more.  
-You can also look at the [Serial monitor](https://github.com/spacehuhn/esp8266_deauther/wiki/Serial) for further debugging.  
+If you don't see a `pwned` network, flash the ESP8266 again. See [installation](https://github.com/SoDebug/esp8266_kill/wiki/Installation) for more.  
+You can also look at the [Serial monitor](https://github.com/SoDebug/esp8266_kill/wiki/Serial) for further debugging.  
 
 ## A Few Notes
 Ok so a few things people like to complain about that are perfectly normal.
@@ -17,7 +17,7 @@ We can't do much about it but we're trying to get the best performance out of it
 **2.** I lose connection when scanning or attacking.  
 Yep. Both for attacking and searching for WiFi stations, the device has to do channel hopping and can not host a network itself.  
 
-Keep in mind that you can always use the [display interface](https://github.com/spacehuhn/esp8266_deauther/wiki/Display) or the [serial interface](https://github.com/spacehuhn/esp8266_deauther/wiki/Serial) for more capabilities and better performance :).  
+Keep in mind that you can always use the [display interface](https://github.com/SoDebug/esp8266_kill/wiki/Display) or the [serial interface](https://github.com/SoDebug/esp8266_kill/wiki/Serial) for more capabilities and better performance :).  
 
 ## Home Page
 

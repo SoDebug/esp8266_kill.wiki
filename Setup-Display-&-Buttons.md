@@ -29,7 +29,7 @@ I will focus on the NodeMCU in this tutorial since it is the most popular ESP826
 - a SSD1306 or SH1106 OLED display with 128x64 pixels
 - optional: a RGB LED (3 single LEDs or a neopixel will also work)
 - optional but recommended: 2x 10k ohm resistors
-- a working Arduino setup that can compile this project (see [Installation](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation) )
+- a working Arduino setup that can compile this project (see [Installation](https://github.com/SoDebug/esp8266_kill/wiki/Installation) )
 - patience
 - common sense
 - the ability to read and follow this tutorial carefully
@@ -165,7 +165,7 @@ By default the LED on GPIO 16 (NodeMCU on-board LED) and the LED on GPIO 2 (ESP-
 
 Now that your setup is done, you have to make some changes to the code.  
 
-1) See [Installation](https://github.com/spacehuhn/esp8266_deauther/wiki/Installation#compiling-using-arduino-ide) on how to compile and flash this project using Arduino.  
+1) See [Installation](https://github.com/SoDebug/esp8266_kill/wiki/Installation#compiling-using-arduino-ide) on how to compile and flash this project using Arduino.  
 
 2) In Arduino under `tools` > `Deauther Config` select `Display Example I2C` or `Display Example SPI` depending on your setup
 

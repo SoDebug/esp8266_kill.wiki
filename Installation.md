@@ -27,7 +27,7 @@
 
 ## Flashing the firmware bin file
 
-You can find precompiled .bin files on the [release page](https://github.com/spacehuhn/esp8266_deauther/releases). Be sure to download the latest version. The 1 MB file should be good for most devices. If you have a NodeMCU with an ESP-12 you can also use the 4MB file. But all in all, it shouldn't matter that much.  
+You can find precompiled .bin files on the [release page](https://github.com/SoDebug/esp8266_kill/releases). Be sure to download the latest version. The 1 MB file should be good for most devices. If you have a NodeMCU with an ESP-12 you can also use the 4MB file. But all in all, it shouldn't matter that much.  
 Use **one** of the following software to flash your ESP8266 with the .bin file.  
 If you're beginner, have a look at [Node2Deauther](#node2deauther).  
 
